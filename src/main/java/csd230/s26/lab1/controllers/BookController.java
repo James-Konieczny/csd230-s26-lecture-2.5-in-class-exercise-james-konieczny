@@ -26,6 +26,13 @@ public class BookController {
         return "bookList"; // Refers to bookList.html
     }
 
+//    @GetMapping
+//    public String getAllBooks(Model model) {
+//        List<BookEntity> books = bookRepository.findAll();
+//        model.addAttribute("books", books); // Packing the suitcase
+//        return "bookList";
+//    }
+
     @GetMapping("/add")
     public String showAddForm(Model model) {
         model.addAttribute("book", new BookEntity());
